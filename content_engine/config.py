@@ -11,3 +11,6 @@ def _get(key: str) -> str:
 
 def get_openrouter_api_key() -> str:
     return _get("OPENROUTER_API_KEY")
+
+def get_openai_api_key() -> str:
+    return _get("OPENAI_API_KEY")

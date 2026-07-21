@@ -1,9 +1,6 @@
 streamlit
 python-dotenv
-requests
 httpx
 openai
-Pillow
-runwayml
-openrouter
 tenacity
+Pillow
